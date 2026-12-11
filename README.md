@@ -2,6 +2,8 @@
 
 Application web éducative, pensée pour mobile et tablette, qui propose des mini-leçons et des exercices de CP à la 3e. Les réponses et l’état des fiches se sauvegardent dans le navigateur.
 
+Le parcours propose des fiches filtrables par classe et matière, notamment en lecture, grammaire, orthographe, conjugaison, vocabulaire, rédaction, calcul, nombres, fractions, proportionnalité, géométrie, mesures, statistiques, histoire, géographie, EMC, langues et sciences. Chaque fiche thématique présente trois exercices avec leurs corrigés et un bouton de lecture à voix haute par synthèse vocale du navigateur. Les attendus évoluent par niveau ; pour compléter le travail, l’application renvoie vers les programmes officiels et ressources pédagogiques.
+
 ## Ouvrir le site
 
 Le site est servi par GitHub Pages à partir de `index.html`.
